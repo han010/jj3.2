@@ -1,0 +1,34 @@
+# 内部文档 - 不要提交到开源仓库
+# Internal documents - DO NOT commit to open source repository
+internal_docs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build outputs
+build/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+*.iml
+.gradle
+local.properties
+.externalNativeBuild
+.cxx
+
+# Logs
+*.log
+
+publish_branch.bat
+publish_branch.sh
